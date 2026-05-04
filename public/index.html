@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MemoPlace</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <h1>MemoPlace</h1>
+    <div>
+      <a href="/memories.html">Вспомним вместе</a>
+      <button class="btn btn-primary" id="addAlbumBtn">+ Добавить альбом</button>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="loading" class="loading">Загружаем...</div>
+    <div id="emptyState" class="empty-state" style="display:none">
+      <h2>Пока нет воспоминаний</h2>
+      <p>Добавьте первый альбом, чтобы начать</p>
+    </div>
+    <div class="albums-grid" id="albumsGrid"></div>
+  </div>
+
+  <!-- Add Album Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <h2>Новый альбом</h2>
+      <form id="addAlbumForm">
+        <div class="form-group">
+          <label for="folderPath">Путь к папке</label>
+          <input type="text" id="folderPath" placeholder="C:\Photos\Rome2024" required>
+          <div class="modal-hint">Абсолютный путь к папке с фото и видео</div>
+        </div>
+        <div class="form-group">
+          <label for="albumTitle">Название</label>
+          <input type="text" id="albumTitle" placeholder="Рим, лето 2024" required>
+        </div>
+        <div class="form-group">
+          <label for="albumDescription">Описание</label>
+          <textarea id="albumDescription" placeholder="Незабываемая поездка..."></textarea>
+        </div>
+        <div class="form-group">
+          <label for="albumLocation">Место <span style="color:#aaa;font-weight:400">(заполнится из фото)</span></label>
+          <input type="text" id="albumLocation" placeholder="Рим, Италия">
+        </div>
+        <div class="error-msg" id="formError"></div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-secondary" id="cancelBtn">Отмена</button>
+          <button type="submit" class="btn btn-primary" id="submitBtn">Создать</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
