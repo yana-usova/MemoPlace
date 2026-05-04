@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вспомним вместе — MemoPlace</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <h1>MemoPlace</h1>
+    <div>
+      <a href="/">Все альбомы</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div id="loading" class="loading">Загружаем воспоминания...</div>
+
+    <div id="content" style="display:none">
+      <div class="section" id="onThisDaySection">
+        <h2 class="section-title">📅 В этот день</h2>
+        <div class="photos-row" id="onThisDayGrid"></div>
+      </div>
+
+      <div class="section">
+        <h2 class="section-title">✨ Случайные воспоминания</h2>
+        <div class="photos-row" id="randomGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/memories.js"></script>
+</body>
+</html>
