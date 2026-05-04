@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Альбом — MemoPlace</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <h1>MemoPlace</h1>
+    <div>
+      <a href="/memories.html">Вспомним вместе</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <a href="/" class="back-link">← Все альбомы</a>
+    <div id="albumHeader" style="margin-bottom:32px"></div>
+    <div id="loading" class="loading">Загружаем...</div>
+    <div class="photos-grid" id="photosGrid"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <div class="lightbox-content">
+      <div class="lightbox-media" id="lightboxMedia"></div>
+      <div class="lightbox-panel">
+        <div>
+          <div class="weight-label">Важность</div>
+          <input type="range" class="weight-slider" id="weightSlider" min="1" max="5" step="1">
+          <div id="weightValue" style="font-size:0.85rem;color:#888;margin-top:4px"></div>
+        </div>
+        <div class="form-group">
+          <label>Описание</label>
+          <textarea id="photoDescription" rows="3"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Место</label>
+          <input type="text" id="photoLocation">
+        </div>
+        <div class="form-group">
+          <label>Дата</label>
+          <input type="date" id="photoDate">
+        </div>
+        <button class="btn btn-primary" id="savePhotoBtn">Сохранить</button>
+        <button class="btn btn-secondary" id="setCoverBtn">Сделать обложкой</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/album.js"></script>
+</body>
+</html>
