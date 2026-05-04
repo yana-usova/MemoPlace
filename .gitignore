@@ -1,0 +1,25 @@
+# Node.js
+server/node_modules/
+server/package-lock.json
+
+# Python
+worker/__pycache__/
+worker/tests/__pycache__/
+worker/.pytest_cache/
+*.pyc
+*.pyo
+
+# Generated thumbnails
+thumbnails/*
+!thumbnails/.gitkeep
+
+# Logs and local state
+progress.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
